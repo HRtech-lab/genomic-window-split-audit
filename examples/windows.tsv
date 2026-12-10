@@ -1,0 +1,13 @@
+chrom	start	end	window_id	split
+chr1	100	160	t1	train
+chr1	130	175	t2	train
+chr1	300	320	t3	train
+chr2	50	100	t4	train
+chr4	100	110	t5	train
+1	170	195	v1	validation
+chr1	321	330	v2	validation
+chr3	60	90	v3	validation
+chr1	140	190	e1	test
+chr1	350	360	e2	test
+chr2	100	110	e3	test
+chr3	95	100	e4	test

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genomic-window-split-audit"
+version = "0.1.0"
+description = "Audit coordinate overlap between machine learning splits in human genomics"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+genomic-split-audit = "genomic_split_audit.cli:main"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

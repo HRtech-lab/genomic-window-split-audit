@@ -1,0 +1,13 @@
+chrom	start	end	window_id	split	length_bp	cross_split_overlap_bp	cross_split_overlap_fraction	nearest_window_id	nearest_split	gap_bp	status
+chr1	140	190	e1	test	50	50	1	v1	validation	0	overlap
+chr1	350	360	e2	test	10	0	0	v2	validation	20	clear
+chr1	100	160	t1	train	60	20	0.33333333	e1	test	0	overlap
+chr1	130	175	t2	train	45	35	0.77777778	v1	validation	0	overlap
+chr1	300	320	t3	train	20	0	0	v2	validation	1	within_buffer
+chr1	170	195	v1	validation	25	20	0.8	e1	test	0	overlap
+chr1	321	330	v2	validation	9	0	0	t3	train	1	within_buffer
+chr2	100	110	e3	test	10	0	0	t4	train	0	within_buffer
+chr2	50	100	t4	train	50	0	0	e3	test	0	within_buffer
+chr3	95	100	e4	test	5	0	0	v3	validation	5	within_buffer
+chr3	60	90	v3	validation	30	0	0	e4	test	5	within_buffer
+chr4	100	110	t5	train	10	0	0	.	.	.	no_other_split_on_chromosome

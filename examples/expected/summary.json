@@ -1,0 +1,58 @@
+{
+  "assembly": "GRCh38",
+  "coordinates": "zero-based half-open",
+  "buffer_bp": 10,
+  "total_windows": 12,
+  "splits": {
+    "test": {
+      "overlap": 1,
+      "within_buffer": 2,
+      "clear": 1,
+      "no_other_split_on_chromosome": 0
+    },
+    "train": {
+      "overlap": 2,
+      "within_buffer": 2,
+      "clear": 0,
+      "no_other_split_on_chromosome": 1
+    },
+    "validation": {
+      "overlap": 1,
+      "within_buffer": 2,
+      "clear": 0,
+      "no_other_split_on_chromosome": 0
+    }
+  },
+  "pairwise_overlap": [
+    {
+      "splits": [
+        "test",
+        "train"
+      ],
+      "shared_unique_bp": 35,
+      "by_chromosome": {
+        "chr1": 35
+      }
+    },
+    {
+      "splits": [
+        "test",
+        "validation"
+      ],
+      "shared_unique_bp": 20,
+      "by_chromosome": {
+        "chr1": 20
+      }
+    },
+    {
+      "splits": [
+        "train",
+        "validation"
+      ],
+      "shared_unique_bp": 5,
+      "by_chromosome": {
+        "chr1": 5
+      }
+    }
+  ]
+}
